@@ -47,6 +47,7 @@ def build_graph_from_kb(edges, bidirectional=True):
             graph[e.to].append((e.frm, e.cost, e.line))
     return graph
 
+
 def euclid_heuristic(a_name, b_name, stations):
     a = stations[a_name]
     b = stations[b_name]
